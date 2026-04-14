@@ -1,3 +1,4 @@
 .vscode
+.idea
 openai-agents-SDK-docs
 .env
